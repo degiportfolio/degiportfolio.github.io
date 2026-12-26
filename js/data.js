@@ -14,7 +14,7 @@
 
 const KONTAK = {
   email: "degicahyanto@gmail.com",
-  instagram: ["degichynt", "dg.archiveee_"],      // tanpa @, boleh lebih dari satu
+  instagram: ["dg.archiveee_"],      // tanpa @, boleh lebih dari satu
 };
 
 const VIDEO = {

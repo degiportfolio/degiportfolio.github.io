@@ -83,8 +83,10 @@
       if (k !== "email") { a.target = "_blank"; a.rel = "noopener"; }
       const isi = el("span", "kanal__isi baris");
       isi.append(Object.assign(el("span"), { textContent: teks }));
-      a.append(el("span", "kanal__nama", nama), isi);
-      a.insertAdjacentHTML("beforeend", '<svg aria-hidden="true"><use href="#i-arrow"/></svg>');
+      a.setAttribute("aria-label", `${nama}: ${teks}`);
+      a.append(isi);
+      a.insertAdjacentHTML("afterbegin", `<svg class="kanal__ikon" aria-hidden="true"><use href="#i-${k}"/></svg>`);
+      a.insertAdjacentHTML("beforeend", '<svg class="kanal__panah" aria-hidden="true"><use href="#i-arrow"/></svg>');
       li.append(a);
       $("#contact-list").append(li);
     });

@@ -42,7 +42,7 @@
 
   const CARA = {
     judul: ".about .title, .bts .title, .projects__head .title",
-    naik: ".about__text p, #tools li, .projects__tools, .board__info .label, .contact__head p",
+    naik: ".about__text > p, .poin li, #tools li, .projects__tools, .board__info .label, .contact__head p",
     samping: ".board__title",
     foto: ".about__photo",
     kotak: ".bts .tile, .board .tile",
